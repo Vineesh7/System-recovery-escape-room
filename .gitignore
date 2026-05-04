@@ -1,0 +1,36 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.pidb
+*.suo
+*.csproj
+*.sln
+*.unityproj
+
+# Visual Studio
+.vs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+CLAUDE.md
+
+# Compile logs
+compile_log.txt
+compile_log2.txt
+
+# Extracted pptx temp folder
+pptx_extracted/
+
+# Video (large — hosted on YouTube instead)
+*.mp4
+
+# Old/duplicate PPT
+System Recovery — A VR Escape Room.pptx
